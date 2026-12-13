@@ -1,5 +1,3 @@
-import java.util.Scanner;
-
 //public class Functionreturn {
 //    static void main(String[] args) {
 //        int first = readnumber();

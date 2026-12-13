@@ -1,4 +1,3 @@
-import java.util.Scanner;
 // bitwise AND operator
 /*class Bitwiseoperators {
     static void main(String[] args) {

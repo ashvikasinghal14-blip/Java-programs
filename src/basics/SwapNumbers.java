@@ -1,5 +1,7 @@
+package basics;
+
 import java.util.Scanner;
-public class swap {
+public class SwapNumbers {
     static void main(String[] args) {
         Scanner input =  new Scanner(System.in);
         System.out.print("Enter value of A: ");

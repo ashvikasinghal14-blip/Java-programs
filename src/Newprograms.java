@@ -407,6 +407,27 @@ import java.util.Scanner;
 //    }
 //}
 
+//Check whether the number is armstrong or not
+//public class Newprograms {
+//    static void main(String[] args) {
+//        Scanner scanner = new Scanner(System.in);
+//        int num, digit, sum = 0, original;
+//        System.out.print("Enter a number: ");
+//        num = scanner.nextInt();
+//        original = num;
+//        while(num!=0) {
+//            digit = num % 10;
+//            sum = sum + (digit * digit * digit);
+//            num = num / 10;
+//        }
+//        if (sum == original)
+//            System.out.print("It is an armstrong number");
+//        else
+//            System.out.print("It is not an armstrong number");
+//
+//    }
+//}
+
 
 //Array Travesal
 //public static void main(String[] args) {
@@ -450,22 +471,22 @@ import java.util.Scanner;
 
 
 //2D Array
-public class Newprograms {
-    public static void main(String[] args) {
-        int[][] arr = {{1,2,3}, {4,5,6}, {7,8,9}};
-        //Travesal
-        int i = 0;
-        while (i < arr.length){
-            int j = 0;
-            while (j < arr[i].length){
-                System.out.print(arr[i][j] + " ");
-                j++;
-            }
-            System.out.println();
-            i++;
-        }
-    }
-}
+//public class Newprograms {
+//    public static void main(String[] args) {
+//        int[][] arr = {{1,2,3}, {4,5,6}, {7,8,9}};
+//        //Travesal
+//        int i = 0;
+//        while (i < arr.length){
+//            int j = 0;
+//            while (j < arr[i].length){
+//                System.out.print(arr[i][j] + " ");
+//                j++;
+//            }
+//            System.out.println();
+//            i++;
+//        }
+//    }
+//}
 
 
 
