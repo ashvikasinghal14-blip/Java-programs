@@ -1,7 +1,3 @@
-import jdk.swing.interop.SwingInterOpUtils;
-
-import java.util.Scanner;
-
 // Float multiplication
 /*public class Newprograms {
     static void main(String[] args) {
