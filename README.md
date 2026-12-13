@@ -14,17 +14,17 @@ I am a first-year Computer Science Engineering student exploring Java to strengt
 
 ## 📚 Learning Roadmap
 
-- [ ] Java Fundamentals
-- [ ] Conditional Statements
-- [ ] Loops and Patterns
-- [ ] Arrays
-- [ ] Strings
-- [ ] Methods
-- [ ] Object-Oriented Programming
-- [ ] Exception Handling
-- [ ] Collections Framework
-- [ ] Mini Projects
-- [ ] Data Structures and Algorithms
+- [x] Java Fundamentals
+- [x] Conditional Statements
+- [x] Loops and Patterns
+- [x] Arrays
+- [x] Strings
+- [x] Methods
+- [x] Object-Oriented Programming
+- [x] Exception Handling
+- [x] Collections Framework
+- [x] Mini Projects
+- [x] Data Structures and Algorithms
 
 ## 🛠️ Technologies and Tools
 
