@@ -8,7 +8,6 @@ public class Armstrongnumber {
 
         int num, digit, sum = 0, original;
         System.out.print("Enter a number: ");
-
         num = scanner.nextInt();
 
         original = num;

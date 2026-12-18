@@ -19,7 +19,8 @@ public class PalindromeNumber {
 
 
     }
-    public static boolean ispalindrome(int num) {
+    public static boolean ispalindrome(int num)
+    {
         return num == reverse(num);
     }
     public static int reverse(int num){

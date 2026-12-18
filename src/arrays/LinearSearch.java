@@ -7,8 +7,8 @@ public class LinearSearch {
         Scanner input = new Scanner(System.in);
 
         int[] arr = {3, 6, 8, 87, 65 ,9, 4, 68, 23, 98, 34};
-        System.out.print("Enter a number: ");
 
+        System.out.print("Enter a number: ");
         int num = input.nextInt();
 
         boolean isfound = isfound(arr,num);
